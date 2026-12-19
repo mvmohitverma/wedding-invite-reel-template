@@ -1,0 +1,45 @@
+{
+  "title": "Wedding invite",
+  "text": {
+    "hostParents": "Mrs. Parent &amp; Mr. Parent",
+    "request": "request the honour of your presence<br>at the wedding of their daughter",
+    "nameOne": "Bride",
+    "nameOneFamily": "Grand D/o Grandparent &amp; Grandparent",
+    "joiner": "with",
+    "nameTwo": "Groom",
+    "nameTwoFamily": "S/o Parent &amp; Parent",
+    "blessingTitle": "॥ श्री गणेशाय नमः ॥",
+    "blessingVerse": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+    "blessingLine": "Seeking blessings for a new beginning",
+    "dates": "Join us · 1st – 2nd January 2030",
+    "signoff": "With love,",
+    "signFamily": "Parent &amp; Parent",
+    "signAnd": "and family",
+    "rsvp": "R.S.V.P. · Contact name",
+    "contact": "00000 00000 · #YourHashtag"
+  },
+  "logo": "assets/img/logo.svg",
+  "music": { "src": "", "volume": 0.9 },
+  "overlays": {
+    "skyinvite": { "clip": "01-sky-hover", "offset": -1.8, "duration": 6 },
+    "blessing": { "clip": "02-gate-move", "offset": 8.0, "duration": 4.9 },
+    "finale": { "fromEnd": 7.5, "duration": 7.5 }
+  },
+  "sfx": [],
+  "clips": [
+    { "name": "00-card-push", "mode": "out" },
+    { "name": "01-sky-hover", "mode": "hover", "keep": 5.0 },
+    { "name": "02-gate-move", "mode": "out" },
+    { "name": "03-event1-move", "mode": "in" },
+    { "name": "04-event1-push", "mode": "out" },
+    { "name": "05-event1-hover", "mode": "hover", "keep": 4.7 },
+    { "name": "06-event2-move", "mode": "in" },
+    { "name": "07-event2-push", "mode": "out" },
+    { "name": "08-event2-hover", "mode": "hover", "keep": 4.7 },
+    { "name": "09-wedding-move", "mode": "in" },
+    { "name": "10-wedding-push", "mode": "out" },
+    { "name": "11-wedding-hover", "mode": "hover", "keep": 5.0 },
+    { "name": "12-stars-move", "mode": "in" },
+    { "name": "13-stars-hover", "mode": "hover", "keep": 5.0 }
+  ]
+}

@@ -1,0 +1,43 @@
+<template><style>
+@font-face{font-family:'Great Vibes';src:url('assets/fonts/great-vibes-latin-400-normal.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Cormorant Garamond';font-weight:600;src:url('assets/fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Cormorant Garamond';font-weight:400;font-style:italic;src:url('assets/fonts/cormorant-garamond-latin-400-italic.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Manrope';font-weight:500;src:url('assets/fonts/manrope-latin-500-normal.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Manrope';font-weight:600;src:url('assets/fonts/manrope-latin-600-normal.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Tiro Devanagari Hindi';src:url('assets/fonts/tiro-devanagari-hindi-400.woff2') format('woff2');font-display:block}
+#root{position:absolute;inset:0;overflow:hidden;--maroon:#8E1B2B;--ink:#3A2418;--gold:#8A5F1E}
+.parch{position:absolute;background-color:#F8EDD5;background-image:linear-gradient(180deg,#FDF6E6 0%,#F5E7C8 100%);border:3px solid #C9A45C;border-radius:30px;box-shadow:0 24px 50px rgba(60,25,5,.45),inset 0 0 0 10px rgba(253,246,230,.9),inset 0 0 0 12px rgba(201,164,92,.55)}
+.c{position:absolute;left:0;right:0;text-align:center}
+.vibes{font-family:'Great Vibes';color:var(--maroon);line-height:1}
+.serif{font-family:'Cormorant Garamond';font-weight:600;color:var(--ink)}
+.ital{font-family:'Cormorant Garamond';font-style:italic;color:var(--ink)}
+.sans{font-family:'Manrope';font-weight:500;color:var(--ink)}
+.kick{font-family:'Manrope';font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.sc{padding:20px 0 34px;line-height:1.2}
+.dev{font-family:'Tiro Devanagari Hindi'}
+#fn-shade{position:absolute;left:-100px;right:-100px;top:420px;height:900px;background:radial-gradient(60% 50% at 50% 45%,rgba(5,8,25,.55),rgba(5,8,25,0) 100%)}
+#fn-love{top:576px;font-size:84px;color:#FBE7B8;text-shadow:0 3px 18px rgba(0,0,0,.8)}
+#fn-fam{top:706px;font-size:44px;color:#FFF6E2;text-shadow:0 2px 12px rgba(0,0,0,.85)}
+#fn-and{top:762px;font-size:32px;color:#FFF6E2;text-shadow:0 2px 12px rgba(0,0,0,.85)}
+#fn-logo{position:absolute;left:470px;top:810px;width:140px;height:140px;filter:drop-shadow(0 3px 10px rgba(0,0,0,.7))}
+#fn-url{top:960px;font-family:'Manrope';font-weight:600;font-size:42px;color:#FFFFFF;text-shadow:0 2px 12px rgba(0,0,0,.9)}
+#fn-tag{top:1020px;font-family:'Manrope';font-weight:600;font-size:30px;letter-spacing:.22em;color:#F2D38A;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+</style>
+<div id="root" data-composition-id="finale" data-start="0" data-duration="7.5" data-width="1080" data-height="1920">
+ <div id="fn-shade"></div>
+ <div id="fn-love" class="c vibes sc">{{signoff}}</div>
+ <div id="fn-fam" class="c serif">{{signFamily}}</div>
+ <div id="fn-and" class="c ital">{{signAnd}}</div>
+ <img id="fn-logo" src="{{logo}}" alt="Monogram">
+ <div id="fn-url" class="c">{{rsvp}}</div>
+ <div id="fn-tag" class="c">{{contact}}</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#fn-shade",{opacity:0},{opacity:1,duration:.6},0);
+tl.fromTo("#fn-love",{opacity:0,clipPath:"inset(-60% 100% -60% -10%)"},{opacity:1,clipPath:"inset(-60% -10% -60% -10%)",duration:.7,ease:"power2.inOut"},0.2);
+tl.fromTo(["#fn-fam","#fn-and"],{opacity:0,y:14},{opacity:1,y:0,duration:.5,ease:"expo.out",stagger:.12},0.8);
+tl.fromTo("#fn-logo",{opacity:0,scale:.85,filter:"blur(8px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.7,ease:"expo.out"},1.2);
+tl.fromTo(["#fn-url","#fn-tag"],{opacity:0,y:14},{opacity:1,y:0,duration:.5,ease:"expo.out",stagger:.15},1.6);
+window.__timelines["finale"]=tl;
+</script></template>

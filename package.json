@@ -1,0 +1,22 @@
+{
+  "name": "wedding-invite-reel-template",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "fonts": "node scripts/fonts.mjs",
+    "placeholders": "python3 -I scripts/placeholder_clips.py",
+    "film": "python3 -I scripts/build_film.py",
+    "film:draft": "DRAFT=1 python3 -I scripts/build_film.py",
+    "generate": "node scripts/generate.mjs",
+    "dev": "npm run generate && npx --yes hyperframes@0.9.23 preview",
+    "check": "npm run generate && npx --yes hyperframes@0.9.23 check",
+    "render": "npm run generate && npx --yes hyperframes@0.9.23 render"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/great-vibes": "^5.3.0",
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/tiro-devanagari-hindi": "^5.3.0"
+  }
+}
